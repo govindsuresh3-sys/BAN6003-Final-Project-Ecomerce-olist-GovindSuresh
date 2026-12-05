@@ -81,3 +81,30 @@ Your final repository should include:
 - presentation or recording, according to Canvas instructions
 
 If your repository is private, make sure the instructor has access before submitting the link.
+
+## Final Project Overview
+
+**Author:** Govind Suresh
+
+This project analyzes the Olist Brazilian E-Commerce dataset to predict order delivery times using linear regression.
+
+## Final Results
+
+- Final ABT: 25,000 orders and 37 columns
+- Duplicate order IDs: 0
+- Modeling sample: 24,138 orders
+- Training/testing split: 80/20
+- Baseline MAE: 6.288 days
+- Linear regression MAE: 5.375 days
+- Linear regression RMSE: 8.644 days
+- R-squared: 0.178
+
+The linear regression model improved prediction accuracy compared to the baseline but should be used as a supporting tool for logistics planning rather than predicting exact delivery dates.
+
+## Final Deliverables
+
+- [Final Notebook](notebooks/olist_project_starter.ipynb)
+- [HTML Report](reports/olist_final_report.html)
+- [Final ABT](outputs/olist_final_abt.csv)
+- [Data Dictionary](outputs/olist_data_dictionary.csv)
+- [Model Metrics](outputs/olist_model_metrics.csv)

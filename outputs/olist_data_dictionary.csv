@@ -1,0 +1,38 @@
+column_name,data_type,description,source,transformation_or_derivation,notes_or_concerns
+order_id,str,Unique identifier for each order,orders,Original field or standardized data type,No missing values
+customer_id,str,Customer identifier associated with the order,orders,Original field or standardized data type,No missing values
+order_status,string,Current status of the order,orders,Original field or standardized data type,No missing values
+order_purchase_timestamp,datetime64[us],Order purchase timestamp,orders,Original field or standardized data type,No missing values
+order_approved_at,datetime64[us],Order approved at,orders,Original field or standardized data type,Contains missing values
+order_delivered_carrier_date,datetime64[us],Order delivered carrier date,orders,Original field or standardized data type,Contains missing values
+order_delivered_customer_date,datetime64[us],Order delivered customer date,orders,Original field or standardized data type,Contains missing values
+order_estimated_delivery_date,datetime64[us],Order estimated delivery date,orders,Original field or standardized data type,No missing values
+customer_unique_id,str,Customer unique id,customers,Original field or standardized data type,No missing values
+customer_zip_code_prefix,int64,Customer zip code prefix,customers,Original field or standardized data type,No missing values
+customer_city,str,Customer city,customers,Original field or standardized data type,No missing values
+customer_state,str,Customer state,customers,Original field or standardized data type,No missing values
+geolocation_zip_code_prefix,float64,Geolocation zip code prefix,Integrated Olist data - verify source,Original field or standardized data type,Contains missing values
+customer_lat,float64,Customer lat,Integrated Olist data - verify source,Original field or standardized data type,Contains missing values
+customer_lng,float64,Customer lng,Integrated Olist data - verify source,Original field or standardized data type,Contains missing values
+customer_geo_source_records,float64,Customer geo source records,Integrated Olist data - verify source,Original field or standardized data type,Contains missing values
+order_item_count,float64,Number of order item records,order_items,Aggregated or derived,Contains missing values
+product_count,float64,Number of unique products in the order,order_items,Aggregated or derived,Contains missing values
+seller_count,float64,Number of unique sellers in the order,order_items and sellers,Aggregated or derived,Contains missing values
+category_count,float64,Category count,Integrated Olist data - verify source,Original field or standardized data type,Contains missing values
+seller_state_count,float64,Seller state count,Integrated Olist data - verify source,Original field or standardized data type,Contains missing values
+item_price_total,float64,Total item price for the order,order_items,Aggregated or derived,Contains missing values
+freight_total,float64,Total shipping cost for the order,order_items,Aggregated or derived,Contains missing values
+product_weight_mean_g,float64,Product weight mean g,Integrated Olist data - verify source,Original field or standardized data type,Contains missing values
+payment_record_count,int64,Payment record count,Integrated Olist data - verify source,Original field or standardized data type,No missing values
+payment_total,float64,Total payment value for the order,order_payments,Aggregated or derived,No missing values
+payment_installments_max,int64,Payment installments max,Integrated Olist data - verify source,Original field or standardized data type,No missing values
+payment_type_count,int64,Payment type count,Integrated Olist data - verify source,Original field or standardized data type,No missing values
+review_record_count,float64,Review record count,Integrated Olist data - verify source,Original field or standardized data type,Contains missing values
+review_score_mean,float64,Average review score for the order,reviews,Aggregated or derived,Contains missing values
+review_comment_present,float64,Review comment present,reviews,Original field or standardized data type,Contains missing values
+purchase_month,int32,Month in which the order was placed,Derived from orders,Aggregated or derived,No missing values
+purchase_dayofweek,int32,Day of the week the order was placed,Derived from orders,Aggregated or derived,No missing values
+promised_delivery_days,int64,Days between purchase and estimated delivery,Derived from orders,Aggregated or derived,No missing values
+delivery_days,float64,Days between purchase and actual delivery,Derived from orders,Aggregated or derived,Contains missing values
+delivered_late,Int64,Whether the delivered order arrived after the estimated date,Derived from orders,Aggregated or derived,Contains missing values
+high_review_score,Int64,Whether the observed review score was 4 or higher,Derived from reviews,Aggregated or derived,Contains missing values
