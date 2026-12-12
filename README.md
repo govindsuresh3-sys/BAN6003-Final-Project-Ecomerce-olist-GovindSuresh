@@ -1,13 +1,3 @@
-## Project Deliverables
-
-- [Final Notebook](notebooks/olist_project_starter.ipynb)
-- [HTML Report](reports/olist_final_report.html)
-- [Final ABT](outputs/olist_final_abt.csv)
-- [Data Dictionary](outputs/olist_data_dictionary.csv)
-- [Model Metrics](outputs/olist_model_metrics.csv)
-
-
-
 # Olist E-Commerce Business Analytics & Delivery Prediction
 
 **Author:** Govind Suresh  
@@ -83,6 +73,14 @@ Although the model improved predictive accuracy, its limited explanatory power s
 - Use historical demand patterns to support inventory and capacity planning.
 - Incorporate additional transportation and geographic variables into future predictive models.
 - Monitor operational KPIs through interactive business intelligence dashboards.
+
+## Project Deliverables
+
+- [Final Notebook](notebooks/olist_project_starter.ipynb)
+- [HTML Report](reports/olist_final_report.html)
+- [Final ABT](outputs/olist_final_abt.csv)
+- [Data Dictionary](outputs/olist_data_dictionary.csv)
+- [Model Metrics](outputs/olist_model_metrics.csv)
 
 ## Repository Structure
 
